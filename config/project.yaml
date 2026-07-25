@@ -1,0 +1,8 @@
+data_inicial: 2022-03-31
+data_final: 2024-12-31
+periodicidade: trimestral
+unidade_analise: cooperativa_trimestre
+fonte: IFData - Banco Central do Brasil
+moeda: BRL
+valores_monetarios: milhares_de_reais
+

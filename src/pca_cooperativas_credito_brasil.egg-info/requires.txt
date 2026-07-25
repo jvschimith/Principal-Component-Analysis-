@@ -1,0 +1,15 @@
+jupyterlab
+matplotlib
+numpy
+openpyxl
+pandas
+plotly
+pyarrow
+pyyaml
+requests
+scikit-learn
+scipy
+
+[dev]
+pytest
+ruff

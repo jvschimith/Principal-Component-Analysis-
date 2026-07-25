@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/pca_cooperativas/__init__.py
+src/pca_cooperativas/extraction/__init__.py
+src/pca_cooperativas/indicators/__init__.py
+src/pca_cooperativas/modeling/__init__.py
+src/pca_cooperativas/transformation/__init__.py
+src/pca_cooperativas/visualization/__init__.py
+src/pca_cooperativas_credito_brasil.egg-info/PKG-INFO
+src/pca_cooperativas_credito_brasil.egg-info/SOURCES.txt
+src/pca_cooperativas_credito_brasil.egg-info/dependency_links.txt
+src/pca_cooperativas_credito_brasil.egg-info/requires.txt
+src/pca_cooperativas_credito_brasil.egg-info/top_level.txt
+tests/test_package.py
