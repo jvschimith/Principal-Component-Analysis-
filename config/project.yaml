@@ -6,3 +6,14 @@ fonte: IFData - Banco Central do Brasil
 moeda: BRL
 valores_monetarios: milhares_de_reais
 
+source_discovery:
+  year_month: 202412
+  institution_types:
+    prudential: 1
+    financial: 2
+    individual: 3
+  reports:
+    accounting: [1, 2, 3, 4]
+    capital: [5]
+    credit_risk: [8]
+    credit_operations: [10]
