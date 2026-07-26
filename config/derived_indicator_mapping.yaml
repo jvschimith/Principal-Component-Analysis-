@@ -1,0 +1,85 @@
+indicators:
+  - id: log_ativo_total
+    display_name: Logaritmo do ativo total
+    formula: log1p(ativo_total)
+    numerator: ativo_total
+    denominator: null
+    prerequisites: [ativo_total]
+    accounting_interpretation: Transformação de porte, não conta contábil.
+    temporal_limitation: Usa estoque no fim do período.
+    valid_when: ativo_total >= 0
+    expected_range: non_negative
+    pca_family: size_and_growth
+    validation_status: confirmed
+  - id: patrimonio_sobre_ativo
+    display_name: Patrimônio sobre ativo
+    formula: patrimonio_liquido / ativo_total
+    numerator: patrimonio_liquido
+    denominator: ativo_total
+    prerequisites: [patrimonio_liquido, ativo_total]
+    accounting_interpretation: Estrutura patrimonial contábil.
+    temporal_limitation: Razão entre estoques de fim de período.
+    valid_when: ativo_total > 0
+    expected_range: a validar; normalmente <= 1
+    pca_family: capital_and_structure
+    validation_status: confirmed
+  - id: depositos_sobre_ativo
+    display_name: Depósitos sobre ativo
+    formula: depositos_total / ativo_total
+    numerator: depositos_total
+    denominator: ativo_total
+    prerequisites: [depositos_total, ativo_total]
+    accounting_interpretation: Participação dos depósitos no financiamento.
+    temporal_limitation: Razão entre estoques de fim de período.
+    valid_when: ativo_total > 0
+    expected_range: a validar; normalmente entre 0 e 1
+    pca_family: capital_and_structure
+    validation_status: confirmed
+  - id: resultado_sobre_ativo
+    display_name: Resultado sobre ativo, não denominado ROA
+    formula: resultado_liquido / ativo_total
+    numerator: resultado_liquido
+    denominator: ativo_total
+    prerequisites: [resultado_liquido, ativo_total]
+    accounting_interpretation: Resultado acumulado dividido pelo ativo final.
+    temporal_limitation: Não é ROA até validar período e ativo médio.
+    valid_when: ativo_total > 0
+    expected_range: a validar
+    pca_family: profitability_and_efficiency
+    validation_status: probable
+  - id: credito_sobre_ativo
+    display_name: Crédito bruto sobre ativo
+    formula: carteira_credito_bruta / ativo_total
+    numerator: carteira_credito_bruta
+    denominator: ativo_total
+    prerequisites: [carteira_credito_bruta, ativo_total]
+    accounting_interpretation: Intensidade de crédito usando conta 78191.
+    temporal_limitation: Razão entre estoques de fim de período.
+    valid_when: ativo_total > 0
+    expected_range: a validar; investigar valores acima de 1
+    pca_family: credit_risk
+    validation_status: probable
+  - id: provisao_sobre_credito
+    display_name: Provisão sobre crédito bruto
+    formula: -provisao_credito_contabil / carteira_credito_bruta
+    numerator: provisao_credito_contabil
+    denominator: carteira_credito_bruta
+    prerequisites: [provisoes_credito, carteira_credito_bruta]
+    accounting_interpretation: Cobertura contábil da carteira por provisões.
+    temporal_limitation: Razão entre estoques de fim de período.
+    valid_when: carteira_credito_bruta > 0 and provisao_credito_contabil <= 0
+    expected_range: non_negative; investigar acima de 1
+    pca_family: credit_risk
+    validation_status: probable
+  - id: resultado_sobre_patrimonio
+    display_name: Resultado sobre patrimônio, não denominado ROE
+    formula: resultado_liquido / patrimonio_liquido
+    numerator: resultado_liquido
+    denominator: patrimonio_liquido
+    prerequisites: [resultado_liquido, patrimonio_liquido]
+    accounting_interpretation: Resultado acumulado dividido pelo patrimônio final.
+    temporal_limitation: Não é ROE até validar período e patrimônio médio.
+    valid_when: patrimonio_liquido > 0
+    expected_range: a validar
+    pca_family: profitability_and_efficiency
+    validation_status: probable

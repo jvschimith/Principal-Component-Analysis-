@@ -1,0 +1,16 @@
+scenarios:
+  main_standard:
+    missing_policy: complete_case
+    outlier_policy: keep
+    scaler: standard
+    feature_set: main
+  robust_sensitivity:
+    missing_policy: complete_case
+    outlier_policy: keep
+    scaler: robust
+    feature_set: main
+  winsorized_sensitivity:
+    missing_policy: complete_case
+    outlier_policy: winsorize_1_99
+    scaler: standard
+    feature_set: main

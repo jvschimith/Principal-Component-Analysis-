@@ -1,0 +1,10 @@
+component,bootstrap_iterations,median_congruence,percentile_5_congruence,percentile_95_congruence,sign_flip_frequency,component_match_frequency,stable,notes
+PC1,500,0.982373462790444,0.7703619672021336,0.9981620821730276,0.176,0.748,False,matched by absolute loading congruence; signs aligned
+PC2,500,0.8950884086324524,0.6108201461465177,0.9969275802623156,0.284,0.624,False,matched by absolute loading congruence; signs aligned
+PC3,500,0.9195626998351284,0.6290308846440966,0.9977861029123716,0.05,0.84,False,matched by absolute loading congruence; signs aligned
+PC4,500,0.934872388223924,0.6672638122585955,0.9968765433726312,0.272,0.73,False,matched by absolute loading congruence; signs aligned
+PC5,500,0.7691986469159886,0.5978871240386017,0.9763203530570376,0.04,0.264,False,matched by absolute loading congruence; signs aligned
+PC6,500,0.794586998928348,0.5430885375182731,0.9666427163032424,0.14,0.394,False,matched by absolute loading congruence; signs aligned
+PC7,500,0.8016156054148248,0.6232777653933276,0.9507900795727176,0.188,0.442,False,matched by absolute loading congruence; signs aligned
+PC8,500,0.8505842294129398,0.5004181209904806,0.978980918459064,0.282,0.68,False,matched by absolute loading congruence; signs aligned
+PC9,500,0.9969430358652698,0.9873149609545878,0.999394975274799,0.0,0.996,True,matched by absolute loading congruence; signs aligned

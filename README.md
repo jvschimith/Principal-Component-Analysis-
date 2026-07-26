@@ -1,89 +1,116 @@
-# Crescimento sob pressão: PCA para identificar perfis financeiros entre cooperativas de crédito brasileiras
+# PCA das cooperativas de crédito brasileiras
 
-## Problema de negócio
+Aplicação educacional e pipeline reproduzível para investigar como porte,
+capitalização, depósitos, crédito, provisionamento e mudanças em 12 meses
+diferenciam cooperativas singulares em dezembro de 2024.
 
-O crescimento acelerado da carteira de crédito pode ocorrer ao mesmo tempo que a
-qualidade dos ativos, as provisões e a rentabilidade se deterioram. O projeto
-pretende organizar uma análise comparável entre cooperativas de crédito para
-identificar esses diferentes perfis financeiros.
+> Esta análise é exploratória. Componentes e scores não são classificação de
+> risco, recomendação financeira, parecer contábil ou avaliação de qualidade.
 
 ## Pergunta de pesquisa
 
-Quais combinações de indicadores contábeis, prudenciais e de risco distinguem
-cooperativas de crédito que expandiram rapidamente suas carteiras, mas
-apresentaram aumento de provisões, piora da qualidade do crédito ou redução da
-rentabilidade entre 2022 e 2024?
+Quais combinações das nove features financeiras sintetizam as diferenças entre
+as cooperativas singulares observáveis em 2024Q4?
 
-## Justificativa
+## Resultados principais
 
-A análise de componentes principais (PCA) permite resumir indicadores
-correlacionados em um conjunto menor de dimensões. Aplicada a uma base
-trimestral, ela pode apoiar uma leitura didática e reprodutível das diferenças
-entre cooperativas, sem substituir análises prudenciais ou avaliações
-institucionais individuais.
+- 753 cooperativas possuem perfis observáveis; 751 formam a matriz complete case.
+- PC1 explica 32,77%, PC2 28,43% e PC3 15,21%.
+- Três componentes resumem 76,41% da variabilidade.
+- As interpretações provisórias são: capitalização/porte/depósitos;
+  provisionamento/recomposição patrimonial; expansão/intensidade do crédito.
+- Treze observações foram sinalizadas como potencialmente influentes e mantidas.
+- RobustScaler e winsorização alteram os eixos; a interpretação não é invariante
+  ao pré-processamento.
 
-## Fonte dos dados
+## Aplicação Streamlit
 
-Dados trimestrais do IFData, disponibilizados pelo Banco Central do Brasil. As
-variáveis e definições efetivamente utilizadas serão registradas no dicionário
-de dados após a inspeção da fonte, sem antecipar nomes de contas contábeis.
-
-## Período analisado
-
-Do primeiro trimestre de 2022 (`2022-03-31`) ao quarto trimestre de 2024
-(`2024-12-31`). Cada observação representa uma cooperativa de crédito em um
-trimestre.
-
-## Etapas previstas
-
-1. Documentar a fonte, as variáveis e os critérios de seleção.
-2. Obter e preservar os dados brutos do IFData.
-3. Limpar, padronizar e validar os dados trimestrais.
-4. Construir indicadores contábeis, prudenciais e de risco.
-5. Preparar as variáveis para a PCA.
-6. Estimar e interpretar os componentes principais.
-7. Visualizar, documentar e testar os resultados.
-
-## Estrutura do repositório
-
-```text
-config/                              parâmetros do projeto
-data/
-├── raw/                             dados originais e imutáveis
-├── interim/                         dados intermediários
-├── processed/                       dados prontos para análise
-└── external/                        dados auxiliares externos
-docs/                                escopo e documentação dos dados
-notebooks/                           análises exploratórias
-reports/figures/                     figuras geradas
-src/pca_cooperativas/
-├── extraction/                      obtenção de dados
-├── transformation/                  limpeza e transformação
-├── indicators/                      construção de indicadores
-├── modeling/                        preparação e modelagem
-└── visualization/                   gráficos e recursos visuais
-tests/                               testes automatizados
-```
-
-## Instalação provisória
-
-Requer Python 3.11 ou superior. Enquanto o fluxo de desenvolvimento não estiver
-consolidado, crie um ambiente virtual e instale o projeto no modo editável:
+Instale o projeto e inicie:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"
+streamlit run app.py
 ```
 
-Execute as verificações com:
+O app usa apenas `app_data/`: não chama a API do Banco Central nem recalibra o
+PCA durante interações.
+
+O histórico compacto contém 9.015 das 9.393 linhas do painel: todas as séries,
+inclusive incompletas, das 753 cooperativas observáveis em 2024Q4. Ele não se
+limita às 751 complete cases do PCA. As 378 exclusões são reconciliadas e
+justificadas em `app_data/app_data_population_audit.csv`.
+
+### Prévia visual
+
+![Scores PC1 × PC2](reports/figures/pca/scores_PC1_PC2.png)
+![Heatmap de loadings](reports/figures/pca/loadings_heatmap_main.png)
+
+As visualizações do aplicativo são versões interativas em Plotly, com hover,
+filtros e destaque seletivo.
+
+## Arquitetura
+
+```text
+app.py                              página inicial
+pages/                              seis páginas Streamlit
+app_data/                           dados públicos compactos e manifesto
+config/                             parâmetros de extração, features e PCA
+data/{raw,interim,processed}/       pipeline local, ignorado pelo Git
+docs/                               metodologia, resultados e reprodução
+notebooks/                          auditorias dos sprints
+reports/figures/pca/                figuras estáticas reproduzíveis
+src/pca_cooperativas/
+├── extraction/                     IFData e persistência raw
+├── transformation/                 população, contas, painel e features
+├── modeling/                       PCA e validações
+└── dashboard/                      dados, filtros, métricas e gráficos do app
+tests/                              testes sem chamadas HTTP
+```
+
+## Fonte e metodologia
+
+Os dados são públicos e vêm do IFData do Banco Central do Brasil. O pipeline
+classifica cooperativas singulares por trimestre, preserva um painel
+desbalanceado entre 2022Q1 e 2024Q4, reconcilia
+`78191 + 78192 = 78193`, constrói features sem imputação e aplica PCA
+padronizado à seção transversal complete case de 2024Q4.
+
+Detalhes:
+
+- [Metodologia](docs/methodology.md)
+- [Interpretação do PCA](docs/pca_interpretation.md)
+- [Aplicação Streamlit](docs/streamlit_app.md)
+- [Resumo dos resultados](docs/results_summary.md)
+- [Reprodutibilidade](docs/reproducibility.md)
+
+## Reprodução do pipeline
 
 ```bash
-pytest
-ruff check .
+.venv/bin/python -m pca_cooperativas.longitudinal_panel --all-periods
+.venv/bin/python -m pca_cooperativas.longitudinal_features
+.venv/bin/python -m pca_cooperativas.pca_analysis
+.venv/bin/python -m pca_cooperativas.dashboard.generate_app_data
 ```
 
-A extração dos dados e a implementação da PCA ainda não fazem parte desta
-estrutura inicial.
+A extração exige rede somente no primeiro comando. A geração do dashboard usa
+artefatos locais validados.
 
+## Testes
+
+```bash
+.venv/bin/python -m pytest
+.venv/bin/python -m ruff check .
+git diff --check
+```
+
+Os testes do dashboard não iniciam servidor ou navegador, não chamam HTTP e
+confirmam que as páginas não recalculam PCA.
+
+## Limitações
+
+O PCA é descritivo e transversal, depende das features escolhidas, tem sinais
+arbitrários e é sensível a observações influentes. O painel é desbalanceado,
+índices prudenciais não integram o modelo principal e rentabilidade permanece
+em sensibilidade. Resultados referem-se exclusivamente a dezembro de 2024.

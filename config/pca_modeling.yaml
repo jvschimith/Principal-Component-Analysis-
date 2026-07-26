@@ -1,0 +1,49 @@
+random_seed: 42
+parallel_analysis_simulations: 1000
+parallel_analysis_percentile: 0.95
+bootstrap_iterations: 500
+loading_interpretation_threshold:
+  strong: 0.50
+  moderate: 0.30
+cumulative_variance_thresholds:
+  - 0.70
+  - 0.80
+component_score_extremes: 10
+
+features:
+  - log_ativo_total
+  - crescimento_log_ativo_12m
+  - crescimento_log_credito_12m
+  - credito_liquido_sobre_ativo
+  - provisao_sobre_credito
+  - delta_provisao_sobre_credito_12m
+  - patrimonio_sobre_ativo
+  - delta_patrimonio_sobre_ativo_12m
+  - depositos_sobre_ativo
+
+scenarios:
+  main_standard:
+    input: pca_matrix_main_unscaled_2024Q4.csv
+    scaler: standard
+    feature_set: main_9
+    outlier_policy: keep
+  robust_sensitivity:
+    input: pca_matrix_robust_unscaled_2024Q4.csv
+    scaler: robust
+    feature_set: main_9
+    outlier_policy: keep
+  winsorized_sensitivity:
+    input: pca_matrix_winsorized_unscaled_2024Q4.csv
+    scaler: standard
+    feature_set: main_9
+    outlier_policy: winsorized_1_99
+  reduced_without_deposits:
+    input: pca_matrix_main_unscaled_2024Q4.csv
+    scaler: standard
+    exclude_features:
+      - depositos_sobre_ativo
+  reduced_without_equity:
+    input: pca_matrix_main_unscaled_2024Q4.csv
+    scaler: standard
+    exclude_features:
+      - patrimonio_sobre_ativo

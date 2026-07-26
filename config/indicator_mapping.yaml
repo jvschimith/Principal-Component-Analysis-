@@ -1,0 +1,463 @@
+indicators:
+  - id: ativo_total
+    display_name: Ativo total
+    status: selected
+    institution_type: 3
+    report_number: 1
+    account: "78182"
+    column_name: Ativo Total
+    description: "[10000007] + [20000004]"
+    unit: BRL
+    accounting_nature: saldo_contabil
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: "[10000007] + [20000004]"
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: true
+    notes: Conta resumo individual; mesma conta aparece no relatório detalhado.
+  - id: patrimonio_liquido
+    display_name: Patrimônio líquido
+    status: selected
+    institution_type: 3
+    report_number: 1
+    account: "78186"
+    column_name: Patrimônio Líquido
+    description: "[60000002] + [70000009] + [80000006]"
+    unit: BRL
+    accounting_nature: saldo_contabil
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: "[60000002] + [70000009] + [80000006]"
+    numerator: null
+    denominator: null
+    expected_sign: review_if_negative
+    source_confirmed: true
+    notes: Conta resumo individual confirmada pela descrição IFData.
+  - id: resultado_liquido
+    display_name: Lucro líquido
+    status: selected
+    institution_type: 3
+    report_number: 1
+    account: "78187"
+    column_name: Lucro Líquido
+    description: "[70000009] + [80000006] - [81956001]"
+    unit: BRL
+    accounting_nature: resultado_contabil
+    stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
+    formula: "[70000009] + [80000006] - [81956001]"
+    numerator: null
+    denominator: null
+    expected_sign: either
+    source_confirmed: true
+    notes: Fluxo acumulado na demonstração de resultado; período requer validação.
+  - id: depositos_total
+    display_name: Depósitos totais
+    status: selected
+    institution_type: 3
+    report_number: 3
+    account: "78287"
+    column_name: "Depósito Total \n(a)"
+    description: "[41000007]"
+    unit: BRL
+    accounting_nature: saldo_contabil
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: "[41000007]"
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: true
+    notes: Total fornecido no relatório de passivo individual.
+  - id: carteira_de_credito
+    display_name: Carteira de crédito
+    status: needs_review
+    institution_type: 3
+    report_number: null
+    account: null
+    column_name: null
+    description: Múltiplas medidas bruta, classificada e líquida de provisão.
+    unit: BRL
+    accounting_nature: saldo_contabil
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Comparar contas 78183, 78191 e 78193 antes da escolha.
+  - id: indice_de_basileia
+    display_name: Índice de Basileia
+    status: candidate
+    institution_type: 1
+    report_number: 1
+    account: "79664"
+    column_name: Índice de Basileia
+    description: Relação entre o Patrimônio de Referência e os ativos ponderados.
+    unit: ratio
+    accounting_nature: indice_fornecido_bcb
+    stock_or_flow: stock
+    temporal_nature: ratio
+    aggregation_rule: not_applicable
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: a validar
+    numerator: patrimonio_de_referencia
+    denominator: ativos_ponderados_pelo_risco
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Unidade e escala exigem validação humana antes do enriquecimento.
+  - id: captacoes
+    display_name: Captações
+    status: needs_review
+    institution_type: null
+    report_number: null
+    account: null
+    column_name: null
+    description: Existem contas resumo e detalhadas em diferentes níveis.
+    unit: a_validar
+    accounting_nature: saldo_contabil
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Requer definição do perímetro e exclusão de dupla contagem.
+  - id: receitas_de_intermediacao
+    display_name: Receitas de intermediação financeira
+    status: needs_review
+    institution_type: 3
+    report_number: 4
+    account: null
+    column_name: null
+    description: Conta agregada e componentes foram encontrados.
+    unit: a_validar
+    accounting_nature: resultado_contabil
+    stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: a_validar
+    source_confirmed: false
+    notes: Confirmar sinal e período acumulado.
+  - id: despesas_de_intermediacao
+    display_name: Despesas de intermediação financeira
+    status: needs_review
+    institution_type: 3
+    report_number: 4
+    account: null
+    column_name: null
+    description: Conta agregada e componentes foram encontrados.
+    unit: a_validar
+    accounting_nature: resultado_contabil
+    stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: a_validar
+    source_confirmed: false
+    notes: Confirmar convenção de sinal.
+  - id: despesas_administrativas
+    display_name: Despesas administrativas
+    status: candidate
+    institution_type: 3
+    report_number: 4
+    account: "78219"
+    column_name: "Despesas Administrativas \n(d4)"
+    description: Composição COSIF informada pelo IFData.
+    unit: a_validar
+    accounting_nature: resultado_contabil
+    stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
+    formula: a validar
+    numerator: null
+    denominator: null
+    expected_sign: a_validar
+    source_confirmed: false
+    notes: Confirmar sinal e período.
+  - id: despesas_com_provisoes
+    display_name: Despesas com provisões
+    status: needs_review
+    institution_type: null
+    report_number: null
+    account: null
+    column_name: null
+    description: Há várias provisões com naturezas distintas.
+    unit: a_validar
+    accounting_nature: resultado_contabil
+    stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: a_validar
+    source_confirmed: false
+    notes: Separar despesa de provisão e estoque de provisão.
+  - id: patrimonio_de_referencia
+    display_name: Patrimônio de referência
+    status: candidate
+    institution_type: 1
+    report_number: 1
+    account: "79649"
+    column_name: "Patrimônio de Referência para Comparação com o RWA \n(e)"
+    description: Capital regulatório Nível I mais Nível II.
+    unit: a_validar
+    accounting_nature: saldo_regulatorio
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: a validar
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Confirmar escala monetária e perímetro prudencial.
+  - id: ativos_ponderados_pelo_risco
+    display_name: Ativos ponderados pelo risco
+    status: needs_review
+    institution_type: 1
+    report_number: null
+    account: null
+    column_name: null
+    description: Diversas parcelas e totais de RWA foram encontrados.
+    unit: a_validar
+    accounting_nature: saldo_regulatorio
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Identificar total aplicável sem somar componentes novamente.
+  - id: capital_principal
+    display_name: Capital principal
+    status: needs_review
+    institution_type: 1
+    report_number: null
+    account: null
+    column_name: null
+    description: Mais de uma linha relacionada ao capital principal.
+    unit: a_validar
+    accounting_nature: saldo_regulatorio
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Validar ajustes e deduções regulatórias.
+  - id: imobilizacao
+    display_name: Índice de imobilização
+    status: candidate
+    institution_type: 1
+    report_number: 1
+    account: "79662"
+    column_name: Índice de Imobilização
+    description: Relação entre Ativo Permanente e Patrimônio de Referência.
+    unit: ratio
+    accounting_nature: indice_fornecido_bcb
+    stock_or_flow: stock
+    temporal_nature: ratio
+    aggregation_rule: not_applicable
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: a validar
+    numerator: ativo_permanente
+    denominator: patrimonio_de_referencia
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Confirmar escala.
+  - id: provisoes
+    display_name: Provisões de crédito
+    status: needs_review
+    institution_type: null
+    report_number: null
+    account: null
+    column_name: null
+    description: Estoques e resultados de provisão aparecem em contas distintas.
+    unit: a_validar
+    accounting_nature: saldo_contabil
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: a_validar
+    source_confirmed: false
+    notes: Confirmar provisão bruta, sinal e escopo.
+  - id: operacoes_vencidas
+    display_name: Operações vencidas
+    status: needs_review
+    institution_type: 2
+    report_number: null
+    account: null
+    column_name: null
+    description: Nenhuma correspondência textual inequívoca no catálogo.
+    unit: a_validar
+    accounting_nature: saldo_credito
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Exige inspeção dos buckets de atraso.
+  - id: inadimplencia
+    display_name: Inadimplência
+    status: needs_review
+    institution_type: 2
+    report_number: null
+    account: null
+    column_name: null
+    description: Conceito não aparece de forma inequívoca.
+    unit: a_validar
+    accounting_nature: indicador_calculado
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: operacoes_vencidas
+    denominator: carteira_de_credito
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Prazo de atraso e denominador precisam ser definidos.
+  - id: ativos_problematicos
+    display_name: Ativos problemáticos
+    status: needs_review
+    institution_type: 2
+    report_number: null
+    account: null
+    column_name: null
+    description: Conceito regulatório requer composição confirmada.
+    unit: a_validar
+    accounting_nature: saldo_credito
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Não inferir a composição por texto.
+  - id: carteira_por_nivel_de_risco
+    display_name: Carteira por nível de risco
+    status: needs_review
+    institution_type: 2
+    report_number: null
+    account: null
+    column_name: null
+    description: Diversas faixas exigem decisão de agregação.
+    unit: a_validar
+    accounting_nature: saldo_credito
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: null
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Preservar níveis antes de qualquer agregação.
+  - id: quantidade_de_operacoes
+    display_name: Quantidade de operações
+    status: candidate
+    institution_type: 2
+    report_number: 10
+    account: null
+    column_name: null
+    description: Uma correspondência textual foi encontrada.
+    unit: count
+    accounting_nature: indicador_fornecido_bcb
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: a validar
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Validar conta, escopo e possibilidade de dupla contagem.
+  - id: quantidade_de_clientes
+    display_name: Quantidade de clientes
+    status: candidate
+    institution_type: 2
+    report_number: 10
+    account: null
+    column_name: null
+    description: Uma correspondência textual foi encontrada.
+    unit: count
+    accounting_nature: indicador_fornecido_bcb
+    stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
+    formula: a validar
+    numerator: null
+    denominator: null
+    expected_sign: non_negative
+    source_confirmed: false
+    notes: Validar conta, conceito de cliente e agregação.

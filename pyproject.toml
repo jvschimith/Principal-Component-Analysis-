@@ -20,6 +20,7 @@ dependencies = [
     "requests",
     "scikit-learn",
     "scipy",
+    "streamlit",
 ]
 
 [project.optional-dependencies]
@@ -42,4 +43,3 @@ target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
-

@@ -6,3 +6,41 @@ fonte: IFData - Banco Central do Brasil
 moeda: BRL
 valores_monetarios: milhares_de_reais
 
+source_discovery:
+  year_month: 202412
+  institution_types:
+    prudential: 1
+    financial: 2
+    individual: 3
+  reports:
+    accounting: [1, 2, 3, 4]
+    capital: [5]
+    credit_risk: [8]
+    credit_operations: [10]
+
+longitudinal_panel:
+  start_year_month: 202203
+  end_year_month: 202412
+  frequency: quarterly
+  year_months:
+    - 202203
+    - 202206
+    - 202209
+    - 202212
+    - 202303
+    - 202306
+    - 202309
+    - 202312
+    - 202403
+    - 202406
+    - 202409
+    - 202412
+  panel_type: unbalanced
+  entity_key: CodInst
+  time_key: AnoMes
+  anomaly_thresholds:
+    ativo_total: 1.0
+    patrimonio_liquido: 1.0
+    depositos_total: 1.5
+    carteira_credito_bruta: 1.0
+    indice_basileia_absolute: 2.0
