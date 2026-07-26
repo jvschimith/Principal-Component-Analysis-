@@ -1,0 +1,97 @@
+{
+  "reference_date": "2024Q4",
+  "year_month": "202412",
+  "historical_period": {
+    "start": "2022Q1",
+    "end": "2024Q4"
+  },
+  "observable_cooperatives": 753,
+  "cooperatives_in_pca": 751,
+  "historical_observations": 9015,
+  "source_panel_rows": 9393,
+  "app_history_rows": 9015,
+  "excluded_rows": 378,
+  "included_institution_count": 753,
+  "population_filter": "CodInst belongs to the 753 cooperative profiles observable in 2024Q4; historical series remain unbalanced and are not limited to the 751 PCA complete cases",
+  "exclusion_reasons_summary": {
+    "institution_not_in_observable_2024Q4_profile_population": 378
+  },
+  "features": [
+    "log_ativo_total",
+    "crescimento_log_ativo_12m",
+    "crescimento_log_credito_12m",
+    "credito_liquido_sobre_ativo",
+    "provisao_sobre_credito",
+    "delta_provisao_sobre_credito_12m",
+    "patrimonio_sobre_ativo",
+    "delta_patrimonio_sobre_ativo_12m",
+    "depositos_sobre_ativo"
+  ],
+  "retained_components": 3,
+  "source_commit": "b3973b7af93425f48872337a48783c02c976d620",
+  "generated_at_utc": "2026-07-26T02:32:03.237514+00:00",
+  "source": "IFData, Banco Central do Brasil",
+  "public_data_note": "Dados públicos agregados e compactos; arquivos raw não são incluídos.",
+  "files": {
+    "cooperative_profiles_2024Q4.parquet": {
+      "sha256": "356fc9a431736d68cdbbccb1131799a7a898a5259e25243f5fe43bd702c289cb",
+      "bytes": 114216,
+      "rows": 753
+    },
+    "cooperative_history_2022_2024.parquet": {
+      "sha256": "48e820345f5dd84f9bee3f364f597add5d8c18455d6a2302565c9953801b3b6e",
+      "bytes": 730084,
+      "rows": 9015
+    },
+    "pca_scores_2024Q4.parquet": {
+      "sha256": "cb0f5f0e17dfc1c877989ebc5f503fb7db477ea3a749463a1c2460378449ded6",
+      "bytes": 182761,
+      "rows": 751
+    },
+    "app_data_population_audit.csv": {
+      "sha256": "15117e606665e5d637430d41ebf8cd6d1b3121b791ba616b6920a5c4d8ee97a8",
+      "bytes": 162502,
+      "rows": 1221
+    },
+    "pca_loadings_2024Q4.csv": {
+      "sha256": "269a06b10ffa7ecad0219795d15a35d0cd8541c61cfc0fea294ef1d602c69ff8",
+      "bytes": 52717,
+      "rows": 371
+    },
+    "pca_explained_variance_2024Q4.csv": {
+      "sha256": "4f29bc9cb9a32e6a4a8cddb1c1ba2355c67aa0bb81bf3d5810e9154bfa1c9d63",
+      "bytes": 4552,
+      "rows": 43
+    },
+    "pca_component_interpretation_2024Q4.csv": {
+      "sha256": "27daeb1aebb81b7164c04cd6df754a69ad231654a445326ffb0518668517a320",
+      "bytes": 2062,
+      "rows": 3
+    },
+    "pca_scenario_comparison_2024Q4.csv": {
+      "sha256": "b9371fc6e5e243701210039f3426b93d37d21d94883c320212575312d7de9ecc",
+      "bytes": 5366,
+      "rows": 34
+    },
+    "pca_influential_observations_2024Q4.csv": {
+      "sha256": "ff8653250cfea6eab4f68ed6c35f9f856d5ff2468494fb30cbd21195cbd26cd3",
+      "bytes": 199456,
+      "rows": 751
+    },
+    "pca_feature_quality_2024Q4.csv": {
+      "sha256": "6f964d19710300e281e4f9a3375e4470da4dbf18f286f0750adde1daf18e1b2a",
+      "bytes": 4190,
+      "rows": 18
+    },
+    "pca_bootstrap_stability_2024Q4.csv": {
+      "sha256": "d6390c862c9a0e3f0dd2a16788041456f0317b4948c9ac1532da3603122bdce5",
+      "bytes": 1376,
+      "rows": 9
+    },
+    "pca_parallel_analysis_2024Q4.csv": {
+      "sha256": "229707b276e88f3818d4712288df5b8559fe6a8902fa26d680f4928d1e4a7880",
+      "bytes": 780,
+      "rows": 9
+    }
+  }
+}

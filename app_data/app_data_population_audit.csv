@@ -1,0 +1,1222 @@
+audit_section,AnoMes,CodInst,metric,value,source_panel_present,app_history_present,exclusion_reason,details
+population_summary,,,source_panel_rows,9393,,,,
+population_summary,,,app_history_rows,9015,,,,
+population_summary,,,excluded_rows,378,,,,
+population_summary,,,included_institution_count,753,,,,
+population_summary,,,source_institution_count,820,,,,
+population_summary,,,source_only_rows,378,,,,
+population_summary,,,app_only_rows,0,,,,
+population_summary,,,source_duplicate_keys,0,,,,
+population_summary,,,app_duplicate_keys,0,,,,
+population_definition,,,source_population,processed longitudinal panel,,,,data/processed/cooperative_financial_panel_2022_2024.parquet; unbalanced CodInst × AnoMes panel
+population_definition,,,population_filter,observable_2024Q4_profiles,,,,include every source row whose CodInst belongs to the 753 cooperative profiles observable in 2024Q4; not restricted to the 751 PCA complete cases
+quarter_count,202203,,rows_and_distinct_institutions,750,,,,source_rows=817; source_distinct=817; app_distinct=750
+quarter_count,202206,,rows_and_distinct_institutions,750,,,,source_rows=814; source_distinct=814; app_distinct=750
+quarter_count,202209,,rows_and_distinct_institutions,750,,,,source_rows=806; source_distinct=806; app_distinct=750
+quarter_count,202212,,rows_and_distinct_institutions,750,,,,source_rows=799; source_distinct=799; app_distinct=750
+quarter_count,202303,,rows_and_distinct_institutions,750,,,,source_rows=789; source_distinct=789; app_distinct=750
+quarter_count,202306,,rows_and_distinct_institutions,751,,,,source_rows=785; source_distinct=785; app_distinct=751
+quarter_count,202309,,rows_and_distinct_institutions,751,,,,source_rows=778; source_distinct=778; app_distinct=751
+quarter_count,202312,,rows_and_distinct_institutions,751,,,,source_rows=768; source_distinct=768; app_distinct=751
+quarter_count,202403,,rows_and_distinct_institutions,753,,,,source_rows=767; source_distinct=767; app_distinct=753
+quarter_count,202406,,rows_and_distinct_institutions,753,,,,source_rows=760; source_distinct=760; app_distinct=753
+quarter_count,202409,,rows_and_distinct_institutions,753,,,,source_rows=757; source_distinct=757; app_distinct=753
+quarter_count,202412,,rows_and_distinct_institutions,753,,,,source_rows=753; source_distinct=753; app_distinct=753
+institution_period_count,,00068987,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00075847,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00129753,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00141155,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00204963,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00259231,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00429890,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00512839,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00548980,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00694389,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00694877,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00698609,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00707903,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00731320,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00778858,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00803287,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00804046,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00815319,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00869687,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00881829,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=11
+institution_period_count,,00913314,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00915950,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,00946465,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00952415,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00966246,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00968602,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00968834,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00971300,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,00977212,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,00991739,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01009908,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01039011,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01042487,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,01060307,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01062439,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01073966,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01090027,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=10
+institution_period_count,,01107759,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01110032,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,01152097,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01155801,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01187961,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01205736,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01235921,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01259518,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01286361,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01288797,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01301541,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01330295,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=11
+institution_period_count,,01330387,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01374196,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01389651,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01439107,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01504952,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01526924,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01530136,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,01551820,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01559914,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01566038,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,01572667,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01604998,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01608685,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01609345,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01635462,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01637949,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01644264,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01657678,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01658426,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01664968,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=10
+institution_period_count,,01667352,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01667766,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01692448,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01699652,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01703620,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01705236,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01709266,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01720488,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,01727929,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01736516,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01739375,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01760242,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01796302,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,01819799,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01848322,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01864151,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,01918144,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=1
+institution_period_count,,01997612,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02000895,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02015588,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02024442,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02025743,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,02031139,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02057584,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02072790,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02083914,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02090126,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02093154,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02104058,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02115870,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02137018,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02144899,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02173447,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02179673,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02192115,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02197569,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02217068,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02230138,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02232228,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02232383,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02254376,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02275781,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02282165,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02282709,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02285107,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02309070,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02335109,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02338666,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02347114,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02382755,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02398976,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02405189,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02446089,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02447120,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02447184,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02448310,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02448839,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02466552,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02475222,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02480577,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02493000,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02528151,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02541707,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02562412,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02587492,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02588819,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02602922,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,02641032,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02641969,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02663426,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02674113,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=5
+institution_period_count,,02723075,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02738981,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02766672,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02794761,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02814832,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02833202,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02843443,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02844024,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02850075,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02853045,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02869663,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02876918,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02883398,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02904125,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02904138,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02910387,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02910987,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02923389,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02924977,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02931166,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,02931668,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02934201,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,02935307,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03000142,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03015152,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03033469,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03042597,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03047549,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03065046,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03102185,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03128973,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,03139644,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03165497,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03212823,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03219207,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03222753,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03269540,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03320525,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03326437,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03329154,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,03358914,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03400651,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03412878,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03419786,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03422007,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03427097,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03428338,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03459850,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03461243,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03485130,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03519240,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03528402,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,03535065,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03566655,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03575699,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03603683,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03612679,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03612764,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03620772,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03632872,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03639902,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03645752,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03657230,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03662047,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03674133,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03685335,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03732359,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03750034,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03793242,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03844699,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03862898,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03941182,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03965737,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03973743,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,03973814,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03985375,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,03990888,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04013172,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04079285,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04120633,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04138455,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=8
+institution_period_count,,04146333,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,04152107,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04158581,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04174720,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04181542,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04237413,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04247370,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04249235,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04261151,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04281182,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,04306351,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04321309,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04350225,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04355489,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04388688,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04406371,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04414354,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04445917,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04463602,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04478231,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04484490,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04490531,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04525997,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04529074,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04546162,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,04565791,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04572960,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04608925,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04622657,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=8
+institution_period_count,,04649337,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04663561,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04694278,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04715685,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04751713,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04791645,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04804353,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04831810,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04833655,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04853988,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04876393,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04886317,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04894460,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04899135,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,04985665,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04995006,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,04998845,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05040680,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05048575,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05070112,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05097757,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05158093,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05203605,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05211129,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05220232,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,05220243,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05222094,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05231945,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05241145,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05241619,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05247312,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05269976,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05276770,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05277312,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05292849,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,05296712,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,05331882,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05392810,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05410056,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05419025,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05424088,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05425526,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05428587,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,05439425,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05442759,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,05460750,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,05463934,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05477038,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05491616,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05494591,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05545390,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05548335,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05582619,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05591437,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05597773,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05658367,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05667301,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05740092,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05745533,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,05746715,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05747018,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05841967,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05856736,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05861932,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05863726,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05888589,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05969937,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05979692,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,05983995,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06031727,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06077760,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06078926,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06126780,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06139650,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06174009,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06324872,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06332931,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06369729,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06910457,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06942423,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,06975532,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07026923,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07070495,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07097064,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07108146,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,07122321,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07194313,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07206072,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07215632,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07252614,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07268499,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07318874,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07320890,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07412987,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07465539,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07469260,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07494300,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07502031,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07509426,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07512780,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07564184,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,07599206,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07651495,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07669921,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07714057,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07753938,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,07789195,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07853842,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=11
+institution_period_count,,07925729,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07946216,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07946451,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,07958405,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08030602,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08041950,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08044854,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08055016,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08071414,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08075352,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08143326,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=11
+institution_period_count,,08240446,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08253539,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08482873,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08488377,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08560508,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08624548,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08647473,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,08652872,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,08742188,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08795285,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08844074,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08850613,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,08931800,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09004796,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09033698,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09128022,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09330158,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09343038,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09403026,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09424988,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09433005,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=5
+institution_period_count,,09463721,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09488496,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09512539,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09552111,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09576849,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09579249,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09590601,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,09639338,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,10143499,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10143743,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10175348,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10209619,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10218474,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10262276,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10311218,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10319386,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10348181,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10453077,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=5
+institution_period_count,,10520232,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10548608,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10719496,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,10736214,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,10808037,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,11356599,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,11907520,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,11969853,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,12272183,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,12384953,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,14046512,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,14913919,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,16564240,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,16651002,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,16721078,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,16779741,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,17314501,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,17343510,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,17361536,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,17411307,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,17502881,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,17607375,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,18140913,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,18310649,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,18340695,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,18966739,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,19402130,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,19449602,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,19495266,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,19551787,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,19869338,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,19875244,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,19962468,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,20062766,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,20177390,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,20622809,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,20833976,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,20833992,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,20961629,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,21110927,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,21130869,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,21597133,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,21661202,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,21670187,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,21797311,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,21866694,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,22656789,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,22724710,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,22749014,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,22753982,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,22760839,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,23241540,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,23623636,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,23949522,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24048910,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24235459,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24431221,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24610065,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24654881,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24795049,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24799033,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,24830879,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25353939,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25363615,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25387655,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25387671,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25387713,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25395435,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25404542,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25420696,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25528753,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25536764,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25606237,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25626490,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=8
+institution_period_count,,25683475,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25743311,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,25798596,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26014175,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26072728,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=1
+institution_period_count,,26178111,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26178533,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26191078,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26359745,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,26408161,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26408187,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26526166,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26529420,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26549311,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26555235,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26563270,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26758433,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,26960328,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,27140946,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=2
+institution_period_count,,27171974,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,27302181,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,28145589,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,28244622,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,28435685,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,28885036,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,29341260,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,29985421,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,30138226,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,30304919,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,30586895,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,30949267,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,31746993,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,31804966,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,31815293,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=5
+institution_period_count,,32422628,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,32430233,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,32467086,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,32474884,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,32615247,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,32983165,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,32995755,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33021064,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33022690,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33370115,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33579731,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33615055,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33735192,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,33924028,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,35571249,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,36900256,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37076205,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37079720,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37255049,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37395399,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37442605,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37554441,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,37631058,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,38588174,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,39231527,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=10
+institution_period_count,,39343350,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41146382,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41180092,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41219353,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41255225,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41669227,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41697103,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41707258,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41753500,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41791005,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41805003,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41931221,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,41931445,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42100982,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42107706,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42258376,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42445122,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42873828,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42880617,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42887133,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42898825,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,42934794,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,43182278,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,43268960,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,43438662,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,43446335,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,43488782,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,43730498,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44223196,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44373041,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44401800,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44469161,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44746352,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44905255,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,44958981,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,45045671,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,45068632,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,45421856,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,45691128,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,46277273,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,46642294,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,47074323,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,47196084,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,47944277,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,48140925,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,48172860,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,48718183,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,49091119,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,49204605,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,49389307,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,49654502,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,50334234,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,50735161,observed_periods,7,True,True,,source_periods=7
+institution_period_count,,51010858,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,51489318,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,52046299,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,52137361,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,52623311,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,52935442,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53184438,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53236808,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53272365,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53505681,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53575491,observed_periods,4,True,True,,source_periods=4
+institution_period_count,,53623781,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53776852,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53800488,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53841911,observed_periods,4,True,True,,source_periods=4
+institution_period_count,,53846242,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53932869,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,53935029,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,54037916,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,54190525,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,54335401,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,54401286,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,54603022,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,55319370,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57038408,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57259525,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57440521,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57545436,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57563728,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57598120,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57647653,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57987273,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,57996878,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,58022195,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,58290800,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,59305565,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,59620708,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,59869560,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,61039038,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=5
+institution_period_count,,62109566,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,62284385,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,62562012,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,62605290,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,62673470,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,62795257,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,62928320,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,63229629,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,64237530,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,64276058,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,64293582,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,64480833,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,64739121,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,65229254,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,65239402,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,66259110,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,66262643,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,66398496,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,66402207,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,66463407,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,66788142,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,67031757,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,67096909,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,67341487,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,67915868,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,67960229,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,68228006,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,68314921,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,68512748,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,68848563,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,68969625,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,69136075,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,69346856,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,70038237,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,70241658,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,70431630,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,70937271,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71069587,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,71146450,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71154256,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71154876,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71163315,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71207740,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71230338,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71237184,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71238232,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71243034,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71261184,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=9
+institution_period_count,,71297899,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71328769,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71336432,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71378426,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=1
+institution_period_count,,71384697,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71392047,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71418784,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71419600,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71432926,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71441406,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71479653,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=7
+institution_period_count,,71491609,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71502181,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71506513,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71698674,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71884498,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,71965313,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,72128440,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,72257793,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,72952138,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73077398,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73092827,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73113243,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73254757,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=6
+institution_period_count,,73326449,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73398646,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73422792,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73443863,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73631483,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73647935,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,73750424,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,74064502,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,74114042,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,74220948,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,74244344,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,74248949,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,75174953,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,76059997,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,76461557,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,77984870,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78157146,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78414067,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78483310,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78825023,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78825270,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78834975,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78840071,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78858107,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78862083,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78865995,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,78907607,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,79052122,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,79063574,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,79086997,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,79342069,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,79457883,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,80959612,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,80959638,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81011686,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81014060,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81016131,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81054686,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81099491,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81115149,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81192106,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81206039,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81292278,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81367880,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81466286,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81607046,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81706616,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,81723108,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,82065285,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,82096447,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,82133182,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,82527557,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,82639451,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,83315408,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,83325811,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,83836114,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,84156470,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,84974278,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,85291086,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,86389236,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,86564051,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,86585049,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,86791837,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,86803939,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=4
+institution_period_count,,86829827,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,86913993,observed_periods,0,True,False,institution_not_in_observable_2024Q4_profile_population,source_periods=3
+institution_period_count,,87067757,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87510475,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87733077,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87733770,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87779625,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87780268,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87780284,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87781530,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87784088,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87795639,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87853206,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87900411,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,87900601,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88038260,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88043187,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88099247,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88183173,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88325113,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88471024,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88530142,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88894548,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,88952130,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,89049738,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,89126130,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,89280960,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,89468565,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,89990501,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,90278987,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,90497256,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,90560434,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,90608712,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,90729369,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,91018408,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,91159764,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,91586982,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,92555150,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,92675578,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,92796564,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,92825397,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,92935741,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,94243839,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,94433109,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,95163002,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,95213211,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,95424891,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,95594941,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,96409263,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,97259253,observed_periods,12,True,True,,source_periods=12
+institution_period_count,,97489280,observed_periods,12,True,True,,source_periods=12
+source_only_row,202203,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202409,00881829,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,00915950,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,00915950,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,00977212,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,01042487,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,01090027,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01110032,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01110032,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01110032,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01110032,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202409,01330295,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,01530136,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01566038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01566038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01566038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01566038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01566038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01566038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,01664968,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01720488,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01720488,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01720488,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,01796302,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,01918144,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,02025743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,02602922,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,02674113,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,02674113,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,02674113,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,02674113,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,02674113,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,02931166,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,02931166,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,02931166,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,02931166,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,03128973,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,03128973,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,03128973,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,03329154,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,03329154,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,03528402,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,03528402,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,03528402,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,03973743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,03973743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,03973743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,03973743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,03973743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,03973743,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,04138455,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,04146333,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,04146333,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,04146333,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,04281182,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,04546162,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,04622657,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,04899135,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,04899135,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05220232,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05220232,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,05220232,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,05292849,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05296712,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05296712,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,05296712,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,05296712,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05428587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05428587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,05428587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,05428587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,05428587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,05428587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05442759,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05442759,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05460750,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05460750,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,05460750,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,05460750,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,05745533,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,05745533,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,05745533,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,05745533,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,05745533,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,05745533,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,07108146,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,07108146,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,07108146,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,07108146,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,07564184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,07753938,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,07753938,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202409,07853842,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202409,08143326,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,08647473,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,08647473,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,08647473,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,08647473,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,08647473,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,08647473,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,08652872,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,08652872,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,09433005,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,09433005,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,09433005,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,09433005,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,09433005,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,09639338,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,09639338,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,09639338,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,09639338,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,10453077,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,10453077,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,10453077,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,10453077,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,10453077,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,10719496,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,10719496,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,19551787,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,19551787,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,19551787,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,19551787,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,19551787,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,19551787,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,21110927,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,25626490,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,26072728,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,26359745,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,27140946,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,27140946,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,31815293,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,31815293,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,31815293,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,31815293,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,31815293,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202406,39231527,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,44958981,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,44958981,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,44958981,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,45421856,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,45421856,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,45421856,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,45421856,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,50334234,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,50334234,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,50334234,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,50334234,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,54603022,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,61039038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,61039038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,61039038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,61039038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,61039038,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,63229629,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,68848563,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,68848563,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,68848563,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,68848563,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,71069587,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202312,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202403,71261184,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,71378426,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202309,71479653,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,73254757,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,73254757,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,73254757,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,73254757,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202303,73254757,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202306,73254757,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,86803939,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,86803939,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,86803939,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202212,86803939,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202203,86913993,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202206,86913993,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
+source_only_row,202209,86913993,key_reconciliation,1,True,False,institution_not_in_observable_2024Q4_profile_population,historically valid source observation retained in the full panel; excluded only from the compact app population
