@@ -10,6 +10,10 @@ indicators:
     unit: BRL
     accounting_nature: saldo_contabil
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: "[10000007] + [20000004]"
     numerator: null
     denominator: null
@@ -27,6 +31,10 @@ indicators:
     unit: BRL
     accounting_nature: saldo_contabil
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: "[60000002] + [70000009] + [80000006]"
     numerator: null
     denominator: null
@@ -44,6 +52,10 @@ indicators:
     unit: BRL
     accounting_nature: resultado_contabil
     stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
     formula: "[70000009] + [80000006] - [81956001]"
     numerator: null
     denominator: null
@@ -61,6 +73,10 @@ indicators:
     unit: BRL
     accounting_nature: saldo_contabil
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: "[41000007]"
     numerator: null
     denominator: null
@@ -78,6 +94,10 @@ indicators:
     unit: BRL
     accounting_nature: saldo_contabil
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -95,6 +115,10 @@ indicators:
     unit: ratio
     accounting_nature: indice_fornecido_bcb
     stock_or_flow: stock
+    temporal_nature: ratio
+    aggregation_rule: not_applicable
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: a validar
     numerator: patrimonio_de_referencia
     denominator: ativos_ponderados_pelo_risco
@@ -112,6 +136,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_contabil
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -129,6 +157,10 @@ indicators:
     unit: a_validar
     accounting_nature: resultado_contabil
     stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
     formula: null
     numerator: null
     denominator: null
@@ -146,6 +178,10 @@ indicators:
     unit: a_validar
     accounting_nature: resultado_contabil
     stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
     formula: null
     numerator: null
     denominator: null
@@ -163,6 +199,10 @@ indicators:
     unit: a_validar
     accounting_nature: resultado_contabil
     stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
     formula: a validar
     numerator: null
     denominator: null
@@ -180,6 +220,10 @@ indicators:
     unit: a_validar
     accounting_nature: resultado_contabil
     stock_or_flow: flow
+    temporal_nature: unknown
+    aggregation_rule: needs_review
+    annualization_rule: needs_review
+    temporal_validation_status: ambiguous
     formula: null
     numerator: null
     denominator: null
@@ -197,6 +241,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_regulatorio
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: a validar
     numerator: null
     denominator: null
@@ -214,6 +262,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_regulatorio
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -231,6 +283,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_regulatorio
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -248,6 +304,10 @@ indicators:
     unit: ratio
     accounting_nature: indice_fornecido_bcb
     stock_or_flow: stock
+    temporal_nature: ratio
+    aggregation_rule: not_applicable
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: a validar
     numerator: ativo_permanente
     denominator: patrimonio_de_referencia
@@ -265,6 +325,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_contabil
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -282,6 +346,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_credito
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -299,6 +367,10 @@ indicators:
     unit: a_validar
     accounting_nature: indicador_calculado
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: operacoes_vencidas
     denominator: carteira_de_credito
@@ -316,6 +388,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_credito
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -333,6 +409,10 @@ indicators:
     unit: a_validar
     accounting_nature: saldo_credito
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: null
     numerator: null
     denominator: null
@@ -350,6 +430,10 @@ indicators:
     unit: count
     accounting_nature: indicador_fornecido_bcb
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: a validar
     numerator: null
     denominator: null
@@ -367,6 +451,10 @@ indicators:
     unit: count
     accounting_nature: indicador_fornecido_bcb
     stock_or_flow: stock
+    temporal_nature: point_in_time
+    aggregation_rule: last
+    annualization_rule: not_applicable
+    temporal_validation_status: probable
     formula: a validar
     numerator: null
     denominator: null
