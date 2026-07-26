@@ -84,6 +84,54 @@ pytest
 ruff check .
 ```
 
-A extração dos dados e a implementação da PCA ainda não fazem parte desta
-estrutura inicial.
+A extração auditável já está implementada. A execução da PCA permanece fora do
+escopo atual.
 
+## Painel longitudinal
+
+O painel processado cobre 12 trimestres explícitos de março de 2022 a dezembro
+de 2024. A unidade é `CodInst × AnoMes` e o painel é desbalanceado: instituições
+com períodos incompletos permanecem no arquivo.
+
+```bash
+.venv/bin/python -m pca_cooperativas.longitudinal_panel --all-periods
+```
+
+Opções: `--year-month YYYYMM`, `--all-periods`, `--skip-download`, `--force` e
+`--validate-only`.
+
+Cada diretório `data/raw/ifdata/YYYYQn/` possui `manifest.json` com schema,
+dimensões e SHA-256. O projeto não presume continuidade institucional a partir
+de ausências. Missing e outliers são preservados; não há imputação,
+winsorização ou balanceamento artificial. A natureza temporal da DRE ainda está
+em validação, por isso o painel distingue resultado reportado de qualquer
+futuro fluxo derivado.
+
+## Engenharia de features para 2024Q4
+
+O comando abaixo gera a matriz transversal candidata, auditoria complete-case,
+qualidade, redundância, sensibilidade de correlações e três cenários não
+escalados:
+
+```bash
+.venv/bin/python -m pca_cooperativas.longitudinal_features
+```
+
+A matriz combina posição em dezembro de 2024 e mudanças em 12 meses. Crescimento
+logarítmico e percentual são preservados separadamente. ROA e ROE derivados não
+entram automaticamente no conjunto principal enquanto a natureza temporal da
+DRE permanecer em revisão. Os cenários de pré-processamento são configuração;
+nenhum PCA é executado.
+# PCA de dezembro de 2024
+
+O Sprint 6 executa o PCA transversal sobre nove features confirmadas, compara
+padronização padrão e robusta, winsorização de sensibilidade e duas
+especificações reduzidas. A execução é reproduzível com:
+
+```bash
+.venv/bin/python -m pca_cooperativas.pca_analysis
+```
+
+Os scores são coordenadas multivariadas, não rankings de desempenho. A
+metodologia e as cautelas de interpretação estão em
+[`docs/pca_interpretation.md`](docs/pca_interpretation.md).

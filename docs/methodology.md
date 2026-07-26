@@ -154,3 +154,79 @@ Todas as razões são recalculadas por junção um-para-um em `CodInst`. Alinham
 posicional por índice Pandas é proibido. A auditoria registra numerador,
 denominador, valor armazenado, valor recalculado e diferença para cada
 cooperativa.
+
+## Painel longitudinal 2022–2024
+
+O painel é desbalanceado e sua unidade é `CodInst × AnoMes`, nos 12 trimestres
+explicitamente configurados entre 202203 e 202412. Cada cadastro é classificado
+no próprio corte; a classificação de 202412 não é aplicada retroativamente.
+Entradas e saídas descrevem somente o primeiro e último período observado.
+Ausência não comprova encerramento, continuidade, fusão ou incorporação.
+
+Arquivos raw válidos são reutilizados. Cada trimestre possui manifest com
+endpoint, horário, dimensões, bytes, schema e SHA-256. Arquivos vazios,
+incompletos ou com hash divergente são coletados novamente; `--force` permite
+recarga explícita. A camada raw nunca é transformada.
+
+O painel preserva valores reportados e missing reais. Não há imputação,
+balanceamento artificial ou exclusão de instituições incompletas. Zeros
+permanecem zero. Outliers e anomalias trimestrais recebem flags, mas não são
+removidos, limitados ou winsorizados.
+
+`resultado_liquido_reportado` mantém a DRE como publicada. Diferenças entre
+períodos são apenas hipóteses de fluxo. A auditoria compara março, junho,
+setembro e dezembro, mas não escolhe entre fluxo trimestral, acumulado semestral
+ou anual apenas pela trajetória. Qualquer futuro fluxo derivado deve coexistir
+com o valor reportado e registrar sua hipótese temporal.
+
+A reconciliação `78191 + 78192 = 78193` é repetida por trimestre. Componentes
+ausentes geram falha documentada, nunca preenchimento. Contas prudenciais são
+condicionais e nenhum saldo consolidado é replicado entre integrantes.
+
+## Features longitudinais para o corte de 2024Q4
+
+A análise transversal usa uma linha por `CodInst` observável em 202412 e combina
+posição atual com mudança entre 202312 e 202412. O lag é exatamente quatro
+trimestres da lista configurada; não se usa deslocamento mensal.
+
+Sob hipótese explícita de DRE acumulada no ano, Q1 é o resultado reportado e
+Q2–Q4 são diferenças sequenciais. A soma desses quatro fluxos produz
+`resultado_12m`. O valor reportado nunca é sobrescrito. Como a hipótese temporal
+ainda exige confirmação, ROA, delta-ROA e ROE permanecem em revisão e fora do
+conjunto principal automático.
+
+O ativo e patrimônio médios principais usam a média dos saldos em `t-4` e `t`.
+Uma análise de sensibilidade usa a média dos cinco saldos trimestrais. As duas
+metodologias ficam em colunas e conjuntos distintos. ROE exige patrimônio médio
+positivo e ausência de mudança de sinal.
+
+Crescimento logarítmico usa a diferença de `log1p` e aceita estoques zero, mas
+não negativos. Crescimento percentual exige denominador anterior positivo.
+Missing nunca é convertido em zero e recebe motivo explícito. Mudanças de razões
+ficam em escala decimal; versões em pontos percentuais são apenas para
+apresentação.
+
+A matriz candidata preserva todas as 753 observações de 2024Q4. Elegibilidade
+complete case é auditada separadamente. A matriz principal não escalada contém
+somente features confirmadas; razões dependentes da hipótese temporal são
+sensibilidades. Nenhuma imputação é aplicada.
+
+Três cenários são documentados sem executar PCA: escala padrão com outliers
+preservados, escala robusta com outliers preservados e winsorização 1/99 apenas
+como sensibilidade. As matrizes anteriores à padronização são sempre
+preservadas. Correlações são comparadas na amostra completa, sem percentis 1/99
+e sem flags de 10 IQR; essas exclusões são diagnósticas, não tratamentos.
+# PCA transversal em 2024Q4
+
+O PCA usa a população complete case observável em dezembro de 2024 e as nove
+features confirmadas no Sprint 5. Identificadores nunca entram no ajuste. O
+cenário principal aplica `StandardScaler`; as sensibilidades usam
+`RobustScaler`, a matriz previamente winsorizada e especificações sem depósitos
+ou sem patrimônio sobre ativo.
+
+A retenção confronta Kaiser, scree plot, análise paralela, variância acumulada,
+erro de reconstrução e interpretabilidade. Sinais e ordem dos componentes são
+alinhados por congruência absoluta antes de comparações. Bootstrap e cenários
+não autorizam exclusão automática de observações. Scores não são medidas de
+qualidade, e interpretações financeiras não são causais. Consulte
+`docs/pca_interpretation.md` para equações e definições.

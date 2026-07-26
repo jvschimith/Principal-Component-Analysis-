@@ -53,3 +53,50 @@ IFData. Nenhum nome de conta contábil é presumido nesta etapa.
 | Resultado/patrimônio | resultado_liquido / patrimonio_liquido | fluxo desconhecido/estoque final | patrimônio > 0 | probable | Não denominar ROE; negativos ficam sem razão |
 | Índice de Basileia | fornecido pelo BCB | ratio | correspondência prudencial válida | probable | Escala fracionária; extremos sob revisão |
 | Índice de imobilização | fornecido pelo BCB | ratio | correspondência prudencial válida | probable | Escala fracionária |
+
+## Painel longitudinal
+
+| campo | tipo | definição | temporalidade | tratamento |
+|---|---|---|---|---|
+| AnoMes | identificação | trimestre explícito YYYYMM | time key | string; sem geração mensal |
+| CodInst | identificação | código da cooperativa singular | entity key | string; zeros preservados |
+| resultado_liquido_reportado | saldo reportado | conta 78187 publicada | natureza da DRE pendente | não diferenciado nem anualizado |
+| resultado_reportado_sobre_ativo | razão provisória | resultado reportado / ativo final | fluxo desconhecido sobre estoque | não denominar ROA |
+| resultado_reportado_sobre_patrimonio | razão provisória | resultado / patrimônio final positivo | fluxo desconhecido sobre estoque | não denominar ROE |
+| credit_reconciliation_passed | flag | valida 78191 + 78192 = 78193 | por trimestre | tolerância 0,01; sem correção |
+| accounting_data_complete | flag | sete contas contábeis disponíveis | por trimestre | missing preservado |
+| capital_data_available | flag | três contas prudenciais disponíveis | por trimestre | dado condicional |
+| included_in_main_analysis | flag | contabilidade completa e sinal esperado | por trimestre | não remove linha do painel |
+
+## Features longitudinais de 2024Q4
+
+| feature | definição | condição | escala | situação |
+|---|---|---|---|---|
+| resultado_liquido_trimestral_derivado | Q1 reportado; Q2–Q4 por diferença sequencial | hipótese YTD | BRL | needs_review |
+| resultado_12m | soma dos quatro resultados trimestrais derivados | quatro trimestres disponíveis | BRL | needs_review |
+| ativo_medio_12m | (ativo em t-4 + ativo em t) / 2 | ambos positivos para ROA | BRL | confirmed |
+| patrimonio_medio_12m | (PL em t-4 + PL em t) / 2 | positivo e sem mudança de sinal para ROE | BRL | confirmed |
+| crescimento_log_ativo_12m | log1p(ativo t) - log1p(ativo t-4) | estoques não negativos | decimal | selected_main |
+| crescimento_log_credito_12m | log1p(crédito t) - log1p(crédito t-4) | estoques não negativos | decimal | selected_main |
+| crescimento_log_depositos_12m | log1p(depósitos t) - log1p(depósitos t-4) | estoques não negativos | decimal | sensitivity |
+| crescimento_ativo_12m_pct | (ativo t - ativo t-4) / ativo t-4 | denominador anterior positivo | decimal | audit |
+| delta_provisao_sobre_credito_12m | razão t - razão t-4 | ambas disponíveis | decimal | selected_main |
+| roa_12m | resultado_12m / ativo médio de extremos | hipótese temporal válida | decimal | needs_review |
+| roe_12m | resultado_12m / patrimônio médio de extremos | PL médio positivo; sem troca de sinal | decimal | needs_review |
+# Artefatos do PCA
+
+| Campo | Tipo | Definição |
+|---|---|---|
+| `PC1` … `PC9` | score | Coordenada da cooperativa no componente; não é nota de qualidade |
+| `loading` | carga correlacional | Correlação entre feature padronizada e score |
+| `feature_contribution` | proporção | Loading ao quadrado normalizado no componente |
+| `cos2_PC1` … `cos2_PC9` | proporção | Qualidade relativa de representação no eixo |
+| `eigenvalue` | variância | Variância explicada pelo componente |
+| `explained_variance_ratio` | proporção | Parcela da variância total |
+| `score_distance` | distância | Norma dos scores, usada somente para influência |
+| `reconstruction_error` | erro | MSE da reconstrução com componentes retidos |
+| `influential_observation_flag` | flag | Sinalização exploratória; não exclui a observação |
+
+`components_` contém autovetores, não os loadings correlacionais publicados.
+Os identificadores `AnoMes`, `CodInst` e `NomeInstituicao` são preservados
+apenas para rastreabilidade.
