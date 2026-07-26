@@ -107,3 +107,50 @@ pendentes quando há mais de uma definição plausível ou escala não confirmad
 Validações contábeis apenas registram falhas. Nenhuma observação é imputada,
 limitada, corrigida ou removida automaticamente. Um limiar de 10 intervalos
 interquartis identifica valores extremos apenas como sinal exploratório.
+
+## Validação semântica e temporal dos indicadores
+
+Valores absolutos mantêm a unidade da conta; razões dividem grandezas e não
+devem herdar automaticamente unidade monetária. Índices prudenciais fornecidos
+pelo BCB são preservados na escala observada. Em 202412, as medianas dos índices
+de Basileia e imobilização indicam escala fracionária (por exemplo, `0,15`
+representa 15% para exibição), mas extremos e sinais negativos permanecem sob
+revisão.
+
+Estoques representam uma posição na data-base e usam, em princípio, a última
+observação do período. Fluxos podem representar trimestre, acumulado no ano ou
+outra janela. Resultado líquido, receitas, despesas e despesas de provisão
+permanecem com natureza temporal desconhecida até validação longitudinal.
+Consequentemente, resultado/ativo e resultado/patrimônio não são chamados de
+ROA ou ROE: essas métricas requerem fluxo temporalmente consistente,
+anualização definida e ativo ou patrimônio médio.
+
+Patrimônio negativo não é imputado nem excluído. A razão
+resultado/patrimônio só é calculada quando o denominador é positivo. Depósitos
+iguais a zero também são valores observados: componentes de depósitos,
+captações, localização, porte e grupo devem ser auditados antes de interpretar
+o zero como modelo operacional, erro ou ausência.
+
+A política de outliers combina z-score, z-score robusto por MAD, limites de
+1,5, 3 e 10 IQR e posição percentílica. Todos recebem inicialmente
+`keep_pending_analysis`; nenhuma regra exclui, limita ou winsoriza valores.
+Imputação é proibida sem justificativa contábil documentada, mecanismo
+reprodutível e análise de sensibilidade.
+
+Para crédito, a identidade observada `78191 + 78192 = 78193` confirma,
+respectivamente, operação bruta, provisão com sinal negativo e carteira líquida
+nos três níveis, com diferenças apenas de arredondamento. A conta `78183`
+permanece um conceito distinto de carteira classificada e não substitui
+automaticamente a carteira bruta.
+
+O snapshot derivado preserva `provisao_credito_contabil` exatamente com o sinal
+da conta 78192. A razão econômica é
+`-provisao_credito_contabil / carteira_credito_bruta`, calculada somente quando
+a carteira é positiva e a provisão é não positiva. Carteira zero e provisão
+positiva geram missing com motivo explícito; não se aplica `abs()` de forma
+silenciosa. A flag `unexpected_provision_sign` identifica provisões positivas.
+
+Todas as razões são recalculadas por junção um-para-um em `CodInst`. Alinhamento
+posicional por índice Pandas é proibido. A auditoria registra numerador,
+denominador, valor armazenado, valor recalculado e diferença para cada
+cooperativa.

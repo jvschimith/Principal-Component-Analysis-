@@ -39,3 +39,17 @@ IFData. Nenhum nome de conta contábil é presumido nesta etapa.
 | Inadimplência | a validar | crédito | Tipo 2 financeiro | vencidos/carteira, parâmetros a validar | razão | indicador calculado | não calculado | needs_review | Definir prazo e denominador |
 | CodInst | não se aplica | cadastro | instituição individual | não se aplica | não se aplica | variável de identificação | string; zeros preservados | confirmado | Chave, não medida financeira |
 | AnoMes | não se aplica | cadastro/relatórios | todos | YYYYMM | não se aplica | variável de identificação | string validada | confirmado | Unidade temporal |
+
+## Indicadores derivados em validação
+
+| conceito | fórmula | natureza temporal | condição | situação | observações |
+|---|---|---|---|---|---|
+| Log do ativo | log1p(ativo_total) | estoque transformado | ativo >= 0 | confirmed | Indicador de porte |
+| Patrimônio/ativo | patrimonio_liquido / ativo_total | razão entre estoques | ativo > 0 | confirmed | Patrimônio negativo é preservado |
+| Depósitos/ativo | depositos_total / ativo_total | razão entre estoques | ativo > 0 | confirmed | Depósito zero continua zero |
+| Resultado/ativo | resultado_liquido / ativo_total | fluxo desconhecido/estoque final | ativo > 0 | probable | Não denominar ROA; requer ativo médio e natureza temporal |
+| Crédito/ativo | carteira_credito_bruta / ativo_total | razão entre estoques | ativo > 0 | probable | Crédito bruto usa 78191 |
+| Provisão/crédito | -provisao_credito_contabil / carteira_credito_bruta | razão entre estoques | crédito > 0 e provisão <= 0 | probable | O sinal original de 78192 é preservado; provisão positiva gera flag e missing |
+| Resultado/patrimônio | resultado_liquido / patrimonio_liquido | fluxo desconhecido/estoque final | patrimônio > 0 | probable | Não denominar ROE; negativos ficam sem razão |
+| Índice de Basileia | fornecido pelo BCB | ratio | correspondência prudencial válida | probable | Escala fracionária; extremos sob revisão |
+| Índice de imobilização | fornecido pelo BCB | ratio | correspondência prudencial válida | probable | Escala fracionária |
